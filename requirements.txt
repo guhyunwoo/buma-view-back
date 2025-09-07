@@ -1,0 +1,7 @@
+sqlalchemy
+fastapi[standard]
+uvicorn[standard]
+pymysql
+python-dotenv
+pydantic
+cryptography
